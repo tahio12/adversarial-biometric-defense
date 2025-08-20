@@ -1,0 +1,162 @@
+[
+  {
+    "index": 10476,
+    "original_identity": "Recep_Tayyip_Erdogan",
+    "original_class_idx": 4545,
+    "target_identity": null,
+    "verification": {
+      "similarity_orig_adv": 0.6946429014205933,
+      "is_same_person": false,
+      "attack_success": true
+    },
+    "perturbation": {
+      "l2_distance": 1.436609148979187,
+      "linf_distance": 0.09177350997924805,
+      "mae": 0.002816320164129138
+    }
+  },
+  {
+    "index": 1824,
+    "original_identity": "Cecile_de_France",
+    "original_class_idx": 835,
+    "target_identity": null,
+    "verification": {
+      "similarity_orig_adv": 0.6866603493690491,
+      "is_same_person": false,
+      "attack_success": true
+    },
+    "perturbation": {
+      "l2_distance": 0.5776395797729492,
+      "linf_distance": 0.04401879012584686,
+      "mae": 0.0009579884936101735
+    }
+  },
+  {
+    "index": 409,
+    "original_identity": "Alvaro_Uribe",
+    "original_class_idx": 210,
+    "target_identity": null,
+    "verification": {
+      "similarity_orig_adv": 0.6999022960662842,
+      "is_same_person": false,
+      "attack_success": true
+    },
+    "perturbation": {
+      "l2_distance": 0.9795160293579102,
+      "linf_distance": 0.06392842531204224,
+      "mae": 0.0016269043553620577
+    }
+  },
+  {
+    "index": 12149,
+    "original_identity": "Tim_Henman",
+    "original_class_idx": 5356,
+    "target_identity": null,
+    "verification": {
+      "similarity_orig_adv": 0.6985668540000916,
+      "is_same_person": false,
+      "attack_success": true
+    },
+    "perturbation": {
+      "l2_distance": 1.1029902696609497,
+      "linf_distance": 0.09380102157592773,
+      "mae": 0.001746981288306415
+    }
+  },
+  {
+    "index": 4506,
+    "original_identity": "Gerhard_Schroeder",
+    "original_class_idx": 1890,
+    "target_identity": null,
+    "verification": {
+      "similarity_orig_adv": 0.685846209526062,
+      "is_same_person": false,
+      "attack_success": true
+    },
+    "perturbation": {
+      "l2_distance": 1.0255907773971558,
+      "linf_distance": 0.08026137948036194,
+      "mae": 0.0017241110326722264
+    }
+  },
+  {
+    "index": 4012,
+    "original_identity": "George_W_Bush",
+    "original_class_idx": 1869,
+    "target_identity": null,
+    "verification": {
+      "similarity_orig_adv": 0.695397675037384,
+      "is_same_person": false,
+      "attack_success": true
+    },
+    "perturbation": {
+      "l2_distance": 1.3065404891967773,
+      "linf_distance": 0.18539279699325562,
+      "mae": 0.0017176104011014104
+    }
+  },
+  {
+    "index": 3657,
+    "original_identity": "Florencia_Macri",
+    "original_class_idx": 1713,
+    "target_identity": null,
+    "verification": {
+      "similarity_orig_adv": 0.6896368265151978,
+      "is_same_person": false,
+      "attack_success": true
+    },
+    "perturbation": {
+      "l2_distance": 0.5488099455833435,
+      "linf_distance": 0.04588967561721802,
+      "mae": 0.0008506094454787672
+    }
+  },
+  {
+    "index": 2286,
+    "original_identity": "Colin_Powell",
+    "original_class_idx": 1045,
+    "target_identity": null,
+    "verification": {
+      "similarity_orig_adv": 0.6992047429084778,
+      "is_same_person": false,
+      "attack_success": true
+    },
+    "perturbation": {
+      "l2_distance": 1.4607588052749634,
+      "linf_distance": 0.10613399744033813,
+      "mae": 0.0024114777334034443
+    }
+  },
+  {
+    "index": 12066,
+    "original_identity": "Thomas_Haeggstroem",
+    "original_class_idx": 5325,
+    "target_identity": null,
+    "verification": {
+      "similarity_orig_adv": 0.6999953985214233,
+      "is_same_person": false,
+      "attack_success": true
+    },
+    "perturbation": {
+      "l2_distance": 1.3302732706069946,
+      "linf_distance": 0.09471440315246582,
+      "mae": 0.002605040557682514
+    }
+  },
+  {
+    "index": 1679,
+    "original_identity": "Carlos_Juarez",
+    "original_class_idx": 781,
+    "target_identity": null,
+    "verification": {
+      "similarity_orig_adv": 0.6901270151138306,
+      "is_same_person": false,
+      "attack_success": true
+    },
+    "perturbation": {
+      "l2_distance": 0.7462400794029236,
+      "linf_distance": 0.07599377632141113,
+      "mae": 0.0014384194510057569
+    }
+  }
+]

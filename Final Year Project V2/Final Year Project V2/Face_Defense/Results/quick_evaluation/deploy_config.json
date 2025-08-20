@@ -1,0 +1,5 @@
+{
+  "detection_threshold": 0.9227401060248186,
+  "identity_aware_benign": true,
+  "target_fpr": null
+}

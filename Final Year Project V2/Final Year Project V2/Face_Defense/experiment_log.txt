@@ -1,0 +1,295 @@
+2025-08-18 20:49:06,071 - INFO - ======================================================================
+2025-08-18 20:49:06,072 - INFO - HYBRID FACE DEFENSE - ORIGINAL RESEARCH
+2025-08-18 20:49:06,072 - INFO - ======================================================================
+2025-08-18 20:49:06,072 - INFO - Project root: /Users/omartahir/Desktop/Final Year Project V4/Final Year Project V2/Final Year Project V2/Face_Defense
+2025-08-18 20:49:06,072 - INFO - Results will be saved to: /Users/omartahir/Desktop/Final Year Project V4/Final Year Project V2/Final Year Project V2/Face_Defense/results
+2025-08-18 20:49:06,072 - INFO - Running quick test...
+2025-08-18 20:49:06,072 - INFO - Checking environment setup...
+2025-08-18 20:49:07,269 - INFO - ✓ torch is available
+2025-08-18 20:49:07,990 - INFO - ✓ torchvision is available
+2025-08-18 20:49:07,991 - INFO - ✓ numpy is available
+2025-08-18 20:49:10,397 - INFO - ✓ sklearn is available
+2025-08-18 20:49:10,563 - INFO - ✓ matplotlib is available
+2025-08-18 20:49:10,563 - INFO - Environment check passed!
+2025-08-18 20:49:10,563 - INFO - Starting: Quick evaluation test
+2025-08-18 20:49:10,563 - INFO - Running: python /Users/omartahir/Desktop/Final Year Project V4/Final Year Project V2/Final Year Project V2/Face_Defense/src/Defence/quick_eval.py
+2025-08-18 20:49:10,609 - ERROR - Failed: Quick evaluation test
+2025-08-18 20:49:10,609 - ERROR - Error: python: can't open file '/Users/omartahir/Desktop/Final': [Errno 2] No such file or directory
+
+2025-08-18 20:49:10,609 - ERROR - 
+💥 Unexpected error: Command 'python /Users/omartahir/Desktop/Final Year Project V4/Final Year Project V2/Final Year Project V2/Face_Defense/src/Defence/quick_eval.py' returned non-zero exit status 2.
+2025-08-20 15:04:31,993 - INFO - ======================================================================
+2025-08-20 15:04:31,993 - INFO - HYBRID FACE DEFENSE - ORIGINAL RESEARCH
+2025-08-20 15:04:31,993 - INFO - ======================================================================
+2025-08-20 15:04:31,993 - INFO - Project root: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense
+2025-08-20 15:04:31,993 - INFO - Results will be saved to: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/results
+2025-08-20 15:04:31,993 - INFO - Running quick test...
+2025-08-20 15:04:31,993 - INFO - Checking environment setup...
+2025-08-20 15:04:33,142 - INFO - ✓ torch is available
+2025-08-20 15:04:33,888 - INFO - ✓ torchvision is available
+2025-08-20 15:04:33,888 - INFO - ✓ numpy is available
+2025-08-20 15:04:35,622 - INFO - ✓ sklearn is available
+2025-08-20 15:04:35,763 - INFO - ✓ matplotlib is available
+2025-08-20 15:04:35,763 - INFO - Environment check passed!
+2025-08-20 15:04:35,763 - INFO - Starting: Quick evaluation test
+2025-08-20 15:04:35,763 - INFO - Running: python /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/src/Defence/quick_eval.py
+2025-08-20 15:04:35,788 - ERROR - Failed: Quick evaluation test
+2025-08-20 15:04:35,788 - ERROR - Error: python: can't open file '/Users/omartahir/Desktop/YTR/Final': [Errno 2] No such file or directory
+
+2025-08-20 15:04:35,788 - ERROR - 
+💥 Unexpected error: Command 'python /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/src/Defence/quick_eval.py' returned non-zero exit status 2.
+2025-08-20 15:09:48,034 - INFO - ======================================================================
+2025-08-20 15:09:48,034 - INFO - HYBRID FACE DEFENSE - ORIGINAL RESEARCH
+2025-08-20 15:09:48,034 - INFO - ======================================================================
+2025-08-20 15:09:48,034 - INFO - Project root: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense
+2025-08-20 15:09:48,034 - INFO - Results will be saved to: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/results
+2025-08-20 15:09:48,034 - INFO - Checking environment setup...
+2025-08-20 15:09:48,671 - INFO - ✓ torch is available
+2025-08-20 15:09:49,028 - INFO - ✓ torchvision is available
+2025-08-20 15:09:49,028 - INFO - ✓ numpy is available
+2025-08-20 15:09:49,914 - INFO - ✓ sklearn is available
+2025-08-20 15:09:49,965 - INFO - ✓ matplotlib is available
+2025-08-20 15:09:49,966 - INFO - Environment check passed!
+2025-08-20 15:09:49,966 - INFO - Setting up datasets...
+2025-08-20 15:09:49,966 - INFO - Starting: Downloading LFW dataset
+2025-08-20 15:09:49,966 - INFO - Running: python /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/scripts/data_processing/download_datasets.py --datasets lfw
+2025-08-20 15:09:49,989 - ERROR - Failed: Downloading LFW dataset
+2025-08-20 15:09:49,989 - ERROR - Error: python: can't open file '/Users/omartahir/Desktop/YTR/Final': [Errno 2] No such file or directory
+
+2025-08-20 15:09:49,989 - ERROR - 
+💥 Unexpected error: Command 'python /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/scripts/data_processing/download_datasets.py --datasets lfw' returned non-zero exit status 2.
+2025-08-20 15:16:37,135 - INFO - ======================================================================
+2025-08-20 15:16:37,136 - INFO - HYBRID FACE DEFENSE - ORIGINAL RESEARCH
+2025-08-20 15:16:37,136 - INFO - ======================================================================
+2025-08-20 15:16:37,136 - INFO - Project root: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense
+2025-08-20 15:16:37,136 - INFO - Results will be saved to: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/results
+2025-08-20 15:16:37,136 - INFO - Checking environment setup...
+2025-08-20 15:16:37,984 - INFO - ✓ torch is available
+2025-08-20 15:16:38,530 - INFO - ✓ torchvision is available
+2025-08-20 15:16:38,531 - INFO - ✓ numpy is available
+2025-08-20 15:16:39,536 - INFO - ✓ sklearn is available
+2025-08-20 15:16:39,611 - INFO - ✓ matplotlib is available
+2025-08-20 15:16:39,612 - INFO - Environment check passed!
+2025-08-20 15:16:39,612 - INFO - Setting up datasets...
+2025-08-20 15:16:39,612 - INFO - Starting: Downloading LFW dataset
+2025-08-20 15:16:39,612 - INFO - Running: python "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/scripts/data_processing/download_datasets.py" --datasets lfw
+2025-08-20 15:16:39,632 - ERROR - Failed: Downloading LFW dataset
+2025-08-20 15:16:39,632 - ERROR - Error:   File "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/scripts/data_processing/download_datasets.py", line 130
+    no_extract: Don't extract the downloaded archives
+                   ^
+SyntaxError: unterminated string literal (detected at line 130)
+
+2025-08-20 15:16:39,632 - ERROR - 
+💥 Unexpected error: Command '['python', '/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/scripts/data_processing/download_datasets.py', '--datasets', 'lfw']' returned non-zero exit status 1.
+2025-08-20 15:17:01,328 - INFO - ======================================================================
+2025-08-20 15:17:01,328 - INFO - HYBRID FACE DEFENSE - ORIGINAL RESEARCH
+2025-08-20 15:17:01,328 - INFO - ======================================================================
+2025-08-20 15:17:01,328 - INFO - Project root: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense
+2025-08-20 15:17:01,328 - INFO - Results will be saved to: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/results
+2025-08-20 15:17:01,328 - INFO - Checking environment setup...
+2025-08-20 15:17:02,233 - INFO - ✓ torch is available
+2025-08-20 15:17:02,724 - INFO - ✓ torchvision is available
+2025-08-20 15:17:02,724 - INFO - ✓ numpy is available
+2025-08-20 15:17:03,659 - INFO - ✓ sklearn is available
+2025-08-20 15:17:03,728 - INFO - ✓ matplotlib is available
+2025-08-20 15:17:03,728 - INFO - Environment check passed!
+2025-08-20 15:17:03,728 - INFO - Setting up datasets...
+2025-08-20 15:17:03,728 - INFO - Starting: Downloading LFW dataset
+2025-08-20 15:17:03,728 - INFO - Running: python "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/scripts/data_processing/download_datasets.py" --datasets lfw
+2025-08-20 15:17:03,747 - ERROR - Failed: Downloading LFW dataset
+2025-08-20 15:17:03,747 - ERROR - Error:   File "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/scripts/data_processing/download_datasets.py", line 38
+    CelebA requires manual download from:
+         ^
+SyntaxError: ':' expected after dictionary key
+
+2025-08-20 15:17:03,747 - ERROR - 
+💥 Unexpected error: Command '['python', '/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/scripts/data_processing/download_datasets.py', '--datasets', 'lfw']' returned non-zero exit status 1.
+2025-08-20 15:18:44,776 - INFO - ======================================================================
+2025-08-20 15:18:44,776 - INFO - HYBRID FACE DEFENSE - ORIGINAL RESEARCH
+2025-08-20 15:18:44,776 - INFO - ======================================================================
+2025-08-20 15:18:44,776 - INFO - Project root: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense
+2025-08-20 15:18:44,776 - INFO - Results will be saved to: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/results
+2025-08-20 15:18:44,776 - INFO - Checking environment setup...
+2025-08-20 15:18:45,482 - INFO - ✓ torch is available
+2025-08-20 15:18:45,924 - INFO - ✓ torchvision is available
+2025-08-20 15:18:45,924 - INFO - ✓ numpy is available
+2025-08-20 15:18:46,710 - INFO - ✓ sklearn is available
+2025-08-20 15:18:46,773 - INFO - ✓ matplotlib is available
+2025-08-20 15:18:46,773 - INFO - Environment check passed!
+2025-08-20 15:18:46,773 - INFO - Checking datasets...
+2025-08-20 15:18:48,206 - INFO - ✓ Dataset already available: 80024 images found
+2025-08-20 15:18:48,206 - INFO - ✓ Skipping download - using existing data
+2025-08-20 15:18:48,206 - INFO - 
+🎉 Experiment completed successfully!
+2025-08-20 15:18:55,586 - INFO - ======================================================================
+2025-08-20 15:18:55,586 - INFO - HYBRID FACE DEFENSE - ORIGINAL RESEARCH
+2025-08-20 15:18:55,586 - INFO - ======================================================================
+2025-08-20 15:18:55,586 - INFO - Project root: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense
+2025-08-20 15:18:55,586 - INFO - Results will be saved to: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/results
+2025-08-20 15:18:55,586 - INFO - Running defense-only pipeline...
+2025-08-20 15:18:55,586 - INFO - Checking environment setup...
+2025-08-20 15:18:56,245 - INFO - ✓ torch is available
+2025-08-20 15:18:56,695 - INFO - ✓ torchvision is available
+2025-08-20 15:18:56,695 - INFO - ✓ numpy is available
+2025-08-20 15:18:57,516 - INFO - ✓ sklearn is available
+2025-08-20 15:18:57,577 - INFO - ✓ matplotlib is available
+2025-08-20 15:18:57,577 - INFO - Environment check passed!
+2025-08-20 15:18:57,577 - INFO - Training hybrid defense...
+2025-08-20 15:18:57,578 - INFO - Starting: Training hybrid defense
+2025-08-20 15:18:57,578 - INFO - Running: python "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/src/Defence/run_hybrid_defense.py" --epochs 25 --lr 0.0001
+2025-08-20 15:18:57,597 - ERROR - Failed: Training hybrid defense
+2025-08-20 15:18:57,598 - ERROR - Error:   File "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/src/Defence/run_hybrid_defense.py", line 10
+    'project_root': project_root,
+IndentationError: unexpected indent
+
+2025-08-20 15:18:57,598 - ERROR - 
+💥 Unexpected error: Command '['python', '/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/src/Defence/run_hybrid_defense.py', '--epochs', '25', '--lr', '0.0001']' returned non-zero exit status 1.
+2025-08-20 15:19:21,213 - INFO - ======================================================================
+2025-08-20 15:19:21,213 - INFO - HYBRID FACE DEFENSE - ORIGINAL RESEARCH
+2025-08-20 15:19:21,213 - INFO - ======================================================================
+2025-08-20 15:19:21,213 - INFO - Project root: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense
+2025-08-20 15:19:21,213 - INFO - Results will be saved to: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/results
+2025-08-20 15:19:21,213 - INFO - Reproducing thesis results...
+2025-08-20 15:19:21,213 - INFO - Starting: Reproducing thesis results
+2025-08-20 15:19:21,213 - INFO - Running: python "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/src/Defence/evaluate_hybrid_defense.py" --individual-evaluation --reproduce-results
+2025-08-20 15:19:25,238 - ERROR - Failed: Reproducing thesis results
+2025-08-20 15:19:25,239 - ERROR - Error: usage: evaluate_hybrid_defense.py [-h] [--model-path MODEL_PATH]
+                                  [--benign-dir BENIGN_DIR]
+                                  [--defense-dataset-dir DEFENSE_DATASET_DIR]
+                                  [--output-dir OUTPUT_DIR]
+                                  [--attacks {Advbiom,fgsm,pgd,cw,deepfool} [{Advbiom,fgsm,pgd,cw,deepfool} ...]]
+                                  [--max-samples MAX_SAMPLES]
+                                  [--detection-threshold DETECTION_THRESHOLD]
+                                  [--identity-aware-benign]
+                                  [--no-identity-aware-benign]
+                                  [--target-fpr TARGET_FPR]
+evaluate_hybrid_defense.py: error: unrecognized arguments: --individual-evaluation --reproduce-results
+
+2025-08-20 15:19:25,239 - ERROR - 
+💥 Unexpected error: Command '['python', '/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/src/Defence/evaluate_hybrid_defense.py', '--individual-evaluation', '--reproduce-results']' returned non-zero exit status 2.
+2025-08-20 15:26:17,663 - INFO - ======================================================================
+2025-08-20 15:26:17,663 - INFO - HYBRID FACE DEFENSE - ORIGINAL RESEARCH
+2025-08-20 15:26:17,663 - INFO - ======================================================================
+2025-08-20 15:26:17,663 - INFO - Project root: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense
+2025-08-20 15:26:17,663 - INFO - Results will be saved to: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/results
+2025-08-20 15:26:17,663 - INFO - Checking environment setup...
+2025-08-20 15:26:18,475 - INFO - ✓ torch is available
+2025-08-20 15:26:18,970 - INFO - ✓ torchvision is available
+2025-08-20 15:26:18,970 - INFO - ✓ numpy is available
+2025-08-20 15:26:19,950 - INFO - ✓ sklearn is available
+2025-08-20 15:26:20,017 - INFO - ✓ matplotlib is available
+2025-08-20 15:26:20,017 - INFO - Environment check passed!
+2025-08-20 15:26:20,017 - INFO - Checking datasets...
+2025-08-20 15:26:21,455 - INFO - ✓ Dataset already available: 80024 images found
+2025-08-20 15:26:21,455 - INFO - ✓ Skipping download - using existing data
+2025-08-20 15:26:21,455 - INFO - 
+🎉 Experiment completed successfully!
+2025-08-20 15:26:54,228 - INFO - ======================================================================
+2025-08-20 15:26:54,228 - INFO - HYBRID FACE DEFENSE - ORIGINAL RESEARCH
+2025-08-20 15:26:54,228 - INFO - ======================================================================
+2025-08-20 15:26:54,228 - INFO - Project root: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense
+2025-08-20 15:26:54,228 - INFO - Results will be saved to: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/results
+2025-08-20 15:26:54,228 - INFO - Reproducing thesis results...
+2025-08-20 15:26:54,228 - INFO - Starting: Reproducing thesis results
+2025-08-20 15:26:54,228 - INFO - Running: python "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/src/Defence/evaluate_hybrid_defense.py" --individual-evaluation --reproduce-results
+2025-08-20 15:33:10,894 - INFO - ======================================================================
+2025-08-20 15:33:10,894 - INFO - HYBRID FACE DEFENSE - ORIGINAL RESEARCH
+2025-08-20 15:33:10,894 - INFO - ======================================================================
+2025-08-20 15:33:10,894 - INFO - Project root: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense
+2025-08-20 15:33:10,894 - INFO - Results will be saved to: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/results
+2025-08-20 15:33:10,894 - INFO - Checking environment setup...
+2025-08-20 15:33:11,857 - INFO - ✓ torch is available
+2025-08-20 15:33:12,538 - INFO - ✓ torchvision is available
+2025-08-20 15:33:12,538 - INFO - ✓ numpy is available
+2025-08-20 15:33:13,580 - INFO - ✓ sklearn is available
+2025-08-20 15:33:13,653 - INFO - ✓ matplotlib is available
+2025-08-20 15:33:13,653 - INFO - Environment check passed!
+2025-08-20 15:33:13,653 - INFO - Checking datasets...
+2025-08-20 15:33:15,155 - INFO - ✓ Dataset already available: 80024 images found
+2025-08-20 15:33:15,155 - INFO - ✓ Skipping download - using existing data
+2025-08-20 15:33:15,155 - INFO - 
+🎉 Experiment completed successfully!
+2025-08-20 20:07:34,314 - INFO - ======================================================================
+2025-08-20 20:07:34,315 - INFO - HYBRID FACE DEFENSE - ORIGINAL RESEARCH
+2025-08-20 20:07:34,315 - INFO - ======================================================================
+2025-08-20 20:07:34,315 - INFO - Project root: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense
+2025-08-20 20:07:34,315 - INFO - Results will be saved to: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/results
+2025-08-20 20:07:34,315 - INFO - Checking environment setup...
+2025-08-20 20:07:35,364 - INFO - ✓ torch is available
+2025-08-20 20:07:35,951 - INFO - ✓ torchvision is available
+2025-08-20 20:07:35,951 - INFO - ✓ numpy is available
+2025-08-20 20:07:37,069 - INFO - ✓ sklearn is available
+2025-08-20 20:07:37,146 - INFO - ✓ matplotlib is available
+2025-08-20 20:07:37,147 - INFO - Environment check passed!
+2025-08-20 20:07:37,147 - INFO - Checking datasets...
+2025-08-20 20:07:39,112 - INFO - ✓ Dataset already available: 80024 images found
+2025-08-20 20:07:39,112 - INFO - ✓ Skipping download - using existing data
+2025-08-20 20:07:39,112 - INFO - 
+🎉 Experiment completed successfully!
+2025-08-20 20:07:45,846 - INFO - ======================================================================
+2025-08-20 20:07:45,846 - INFO - HYBRID FACE DEFENSE - ORIGINAL RESEARCH
+2025-08-20 20:07:45,846 - INFO - ======================================================================
+2025-08-20 20:07:45,846 - INFO - Project root: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense
+2025-08-20 20:07:45,846 - INFO - Results will be saved to: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/results
+2025-08-20 20:07:45,846 - INFO - Running quick test...
+2025-08-20 20:07:45,846 - INFO - Checking environment setup...
+2025-08-20 20:07:46,611 - INFO - ✓ torch is available
+2025-08-20 20:07:47,102 - INFO - ✓ torchvision is available
+2025-08-20 20:07:47,103 - INFO - ✓ numpy is available
+2025-08-20 20:07:48,027 - INFO - ✓ sklearn is available
+2025-08-20 20:07:48,092 - INFO - ✓ matplotlib is available
+2025-08-20 20:07:48,092 - INFO - Environment check passed!
+2025-08-20 20:07:48,092 - INFO - Starting: Quick evaluation test
+2025-08-20 20:07:48,092 - INFO - Running: python "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/src/Defence/quick_eval.py"
+2025-08-20 20:09:05,266 - INFO - 
+⏹️  Experiment interrupted by user
+2025-08-20 20:11:04,174 - INFO - ======================================================================
+2025-08-20 20:11:04,174 - INFO - HYBRID FACE DEFENSE - ORIGINAL RESEARCH
+2025-08-20 20:11:04,175 - INFO - ======================================================================
+2025-08-20 20:11:04,175 - INFO - Project root: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense
+2025-08-20 20:11:04,175 - INFO - Results will be saved to: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/results
+2025-08-20 20:11:04,175 - INFO - Running quick test...
+2025-08-20 20:11:04,175 - INFO - Checking environment setup...
+2025-08-20 20:11:05,130 - INFO - ✓ torch is available
+2025-08-20 20:11:05,702 - INFO - ✓ torchvision is available
+2025-08-20 20:11:05,702 - INFO - ✓ numpy is available
+2025-08-20 20:11:06,945 - INFO - ✓ sklearn is available
+2025-08-20 20:11:07,024 - INFO - ✓ matplotlib is available
+2025-08-20 20:11:07,024 - INFO - Environment check passed!
+2025-08-20 20:11:07,024 - INFO - Starting: Quick evaluation test
+2025-08-20 20:11:07,024 - INFO - Running: python "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/src/Defence/quick_eval.py"
+2025-08-20 20:11:42,476 - INFO - 
+⏹️  Experiment interrupted by user
+2025-08-20 20:11:42,477 - INFO - 
+⏹️  Experiment interrupted by user
+2025-08-20 20:12:52,073 - INFO - ======================================================================
+2025-08-20 20:12:52,073 - INFO - HYBRID FACE DEFENSE - ORIGINAL RESEARCH
+2025-08-20 20:12:52,073 - INFO - ======================================================================
+2025-08-20 20:12:52,073 - INFO - Project root: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense
+2025-08-20 20:12:52,073 - INFO - Results will be saved to: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/results
+2025-08-20 20:12:52,073 - INFO - Running quick test...
+2025-08-20 20:12:52,073 - INFO - Checking environment setup...
+2025-08-20 20:12:52,986 - INFO - ✓ torch is available
+2025-08-20 20:12:53,529 - INFO - ✓ torchvision is available
+2025-08-20 20:12:53,529 - INFO - ✓ numpy is available
+2025-08-20 20:12:54,549 - INFO - ✓ sklearn is available
+2025-08-20 20:12:54,623 - INFO - ✓ matplotlib is available
+2025-08-20 20:12:54,623 - INFO - Environment check passed!
+2025-08-20 20:12:54,623 - INFO - Starting: Quick evaluation test
+2025-08-20 20:12:54,623 - INFO - Running: python "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/src/Defence/quick_eval.py"
+2025-08-20 20:13:27,400 - INFO - 
+⏹️  Experiment interrupted by user
+2025-08-20 20:13:27,401 - INFO - 
+⏹️  Experiment interrupted by user
+2025-08-20 20:20:50,195 - INFO - ======================================================================
+2025-08-20 20:20:50,195 - INFO - HYBRID FACE DEFENSE - ORIGINAL RESEARCH
+2025-08-20 20:20:50,195 - INFO - ======================================================================
+2025-08-20 20:20:50,195 - INFO - Project root: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense
+2025-08-20 20:20:50,195 - INFO - Results will be saved to: /Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/results
+2025-08-20 20:20:50,195 - INFO - Reproducing thesis results...
+2025-08-20 20:20:50,195 - INFO - Starting: Reproducing thesis results
+2025-08-20 20:20:50,195 - INFO - Running: python "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/src/Defence/evaluate_hybrid_defense.py"
+2025-08-20 20:21:11,196 - INFO - 
+⏹️  Experiment interrupted by user
+2025-08-20 20:21:11,197 - INFO - 
+⏹️  Experiment interrupted by user

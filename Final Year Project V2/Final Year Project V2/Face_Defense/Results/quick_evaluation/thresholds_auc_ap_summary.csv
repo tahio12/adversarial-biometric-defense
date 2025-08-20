@@ -1,0 +1,4 @@
+Attack Type,Threshold (optimal),Threshold (model),ROC AUC,AP
+Advbiom,0.838303,0.438746,0.9188,0.8859
+pgd,0.774523,0.438746,0.9310,0.9242
+fgsm,0.922740,0.438746,0.9125,0.8551

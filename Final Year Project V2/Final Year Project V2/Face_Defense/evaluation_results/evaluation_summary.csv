@@ -1,0 +1,4 @@
+Attack Type,Accuracy,F1 Score,Precision,Recall,FPR,FNR,Attack Detection Rate,Benign Acceptance Rate,Optimal Threshold,Benign Dist (μ±σ),Adv Dist (μ±σ),Samples (B/A),TP_opt,FP_opt,TN_opt,FN_opt,Adv Success (count)_opt,Adv Success (rate)_opt,F1 (model thr),Accuracy (model thr),Adv Success (rate) (model thr)
+Advbiom,0.852,0.864,0.804,0.934,0.230,0.066,0.934,0.770,0.583,0.512±0.099,0.686±0.072,495/500,467,114,381,33,33,0.066,0.669,0.504,0.000
+fgsm,0.866,0.876,0.821,0.938,0.206,0.062,0.938,0.794,0.591,0.505±0.107,0.703±0.074,495/500,469,102,393,31,31,0.062,0.670,0.505,0.000
+pgd,0.889,0.891,0.885,0.896,0.117,0.104,0.896,0.883,0.633,0.505±0.103,0.723±0.077,495/500,448,58,437,52,52,0.104,0.669,0.504,0.000

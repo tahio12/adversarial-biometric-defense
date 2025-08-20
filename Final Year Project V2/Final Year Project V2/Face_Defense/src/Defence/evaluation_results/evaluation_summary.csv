@@ -1,0 +1,4 @@
+Attack Type,Accuracy,F1 Score,Precision,Recall,FPR,FNR,Attack Detection Rate,Benign Acceptance Rate,Benign Dist (μ±σ),Adv Dist (μ±σ),Samples (B/A)
+Advbiom,0.603,0.521,0.432,0.657,0.423,0.343,0.774,0.432,1.111±0.596,1.367±0.509,500/500
+pgd,0.636,0.543,0.432,0.730,0.403,0.270,0.840,0.432,1.111±0.596,1.448±0.478,500/500
+fgsm,0.625,0.535,0.432,0.704,0.410,0.296,0.818,0.432,1.111±0.596,1.416±0.501,500/500

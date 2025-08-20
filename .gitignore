@@ -23,9 +23,9 @@ share/python-wheels/
 *.egg
 MANIFEST
 
-# PyTorch
-*.pth
-*.pt
+# PyTorch - Now tracked with Git LFS
+# *.pth
+# *.pt
 
 # Jupyter Notebook
 .ipynb_checkpoints
@@ -42,22 +42,22 @@ venv.bak/
 # Conda environments
 AdvBiom_env_new/
 
-# Dataset directories (often too large for git)
-data/*/
+# Dataset directories - Now tracked with Git LFS
+# data/*/
 !data/.gitkeep
-*.h5
-*.hdf5
+# *.h5
+# *.hdf5
 
-# Model files (often too large for git)
-models/*/
+# Model files - Now tracked with Git LFS
+# models/*/
 !models/.gitkeep
 !models/README.md
 
-# Results and logs
-*.log
+# Results and logs - Allow for academic submission
+# *.log
 logs/
-Results/*/
-evaluation_results/*/
+# Results/*/
+# evaluation_results/*/
 
 # macOS
 .DS_Store
@@ -87,20 +87,20 @@ __MACOSX/
 temp_*.py
 *.tmp
 
-# Large binary files
-*.bin
-*.pkl
-*.pickle
+# Large binary files - Now tracked with Git LFS
+# *.bin
+# *.pkl
+# *.pickle
 
 # Miniconda installer
 Miniconda3-*.sh
 
-# Experimental outputs
-experiment_log.txt
-fgsm_obfuscation_eval_summary.json
+# Experimental outputs - Allow for academic submission
+# experiment_log.txt
+# fgsm_obfuscation_eval_summary.json
 
-# Large image directories
-*.png
-*.jpg
-*.jpeg
+# Large image directories - Allow for academic submission
+# *.png
+# *.jpg
+# *.jpeg
 !README_images/

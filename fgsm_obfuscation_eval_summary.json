@@ -1,0 +1,15 @@
+{
+  "dataset_dir": "/Users/omartahir/Desktop/Final Year Project V4/Final Year Project V2/Final Year Project V2/AdvBiom_Replication_Project/data/face/LFW/processed",
+  "model_path": "/Users/omartahir/Desktop/Final Year Project V4/Final Year Project V2/Final Year Project V2/AdvBiom_Replication_Project/models/face/facenet_best.pt",
+  "device": "mps",
+  "epsilon": 0.15,
+  "far": 0.001,
+  "dev_identities": 50,
+  "eval_identities": 507,
+  "tau": 0.9389998493194581,
+  "max_eval_pairs": 100,
+  "max_dev_identities": 50,
+  "num_pairs": 100,
+  "num_success": 100,
+  "asr": 1.0
+}

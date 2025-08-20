@@ -1,0 +1,15 @@
+{
+  "model_path": "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/models/defence/hybrid_defense_output/best_model.pt",
+  "model_sha256": "d12cdf6a286e95f4ba07f65fc2fdfa70f9d139e86eadd3672b0a452659b4bc30",
+  "detection_threshold": 0.24601985546395078,
+  "identity_aware_benign": true,
+  "target_fpr": null,
+  "attacks": [
+    "Advbiom",
+    "fgsm",
+    "pgd"
+  ],
+  "benign_dir": "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/data/face/CASIA-WebFace",
+  "defense_dataset_dir": "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/data/defense_dataset",
+  "memory": {}
+}
