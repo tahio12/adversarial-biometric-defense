@@ -1,0 +1,65 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & tooling
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# OS / editor files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+.idea/
+.vscode/
+
+# Build / packaging
+build/
+dist/
+.eggs/
+*.egg-info/
+*.egg
+wheels/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Logs
+*.log
+experiment_log.txt
+logs/
+
+# Results and generated artifacts
+results/
+Results/
+**/evaluation_results/**
+**/quick_evaluation/**
+visualizations/
+
+# Data (large datasets)
+data/
+# (Whitelist small metadata under data/ with ! patterns if needed)
+
+# Models (large weights & checkpoints)
+models/defence/hybrid_defense_output/checkpoints/
+models/face/training_checkpoints/
+*.pt
+*.pth
+
+# Arrays/binaries generated during runs
+*.npy
+*.npz
+*.bin
+
+# Installers / misc
+Miniconda*-MacOSX-*.sh
+
+# Mac-specific metadata
+__MACOSX/

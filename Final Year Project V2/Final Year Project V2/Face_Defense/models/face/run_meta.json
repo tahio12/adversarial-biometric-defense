@@ -1,0 +1,28 @@
+{
+  "args": {
+    "dataset": "casia",
+    "data_dir": "data/face/CASIA-WebFace/casia dataset",
+    "processed_dir": null,
+    "pretrained": "casia-webface",
+    "batch_size": 32,
+    "epochs": 20,
+    "lr": 0.0001,
+    "margin": 0.2,
+    "embedding_size": 512,
+    "num_workers": 4,
+    "center_loss_weight": 0.01,
+    "center_lr": 0.5,
+    "eval_every": 1,
+    "save_dir": "models/face",
+    "num_pairs": 2000,
+    "seed": 42,
+    "device": "cuda",
+    "mining_strategy": "semi-hard",
+    "use_identity_split": true,
+    "train_ratio": 0.7,
+    "val_ratio": 0.15,
+    "test_ratio": 0.15
+  },
+  "git": "",
+  "date": "2025-05-25 22:19:07.793254"
+}

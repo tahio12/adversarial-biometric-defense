@@ -1,0 +1,21 @@
+{
+    "benign_dir": "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/data/face/CASIA-WebFace",
+    "adv_dirs": [
+        "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/data/defense_dataset/Advbiom",
+        "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/data/defense_dataset/fgsm",
+        "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/data/defense_dataset/pgd"
+    ],
+    "adv_weights": null,
+    "facenet_path": "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/models/face/facenet_best.pt",
+    "output_dir": "/Users/omartahir/Desktop/YTR/Final Year Project V2/Final Year Project V2/Face_Defense/models/defence/hybrid_defense_output",
+    "batch_size": 8,
+    "lr": 0.0001,
+    "epochs": 1,
+    "margin": 1.0,
+    "consistency_weight": 0.5,
+    "positive_loss_weight": 0.5,
+    "patience": 8,
+    "max_samples": 100,
+    "projection_dim": 128,
+    "detection_threshold": 1.0
+}
